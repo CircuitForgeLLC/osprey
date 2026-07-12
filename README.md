@@ -102,3 +102,7 @@ Osprey is developed and maintained on Forgejo at [git.opensourcesolarpunk.com/Ci
 ---
 
 *Circuit Forge LLC — Privacy · Safety · Accessibility*
+
+---
+
+Humans own design, architecture, code review, testing, and verification. LLMs are part of our development workflow. [Our positions on LLM use →](https://circuitforge.tech/positions)
